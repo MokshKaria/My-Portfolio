@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moksh | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Moksh</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#home">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="#about">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="#skills">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#certifications">Certificates</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="#about">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home" onclick="cancel()">Home</a>
+                <a href="#about" onclick="cancel()">About</a>
+                <a href="#skills" onclick="cancel()">Skills</a>
+                <a href="#certifications" onclick="cancel()">Certificates</a>
+                <a href="#about" onclick="cancel()">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="main-container">
+            <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                <img src="main.jpg" alt="Moksh">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Hi, It's <span>Moksh</span></h1>
+                <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">I'm a <span>Developer</span></div>
+                <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">
+                    The customer experience is important, and challenges do exist. Some efforts may involve difficulty, but similar pains can be endured to achieve progress. Responsibilities are taken upon oneself, and obstacles are faced without avoiding them.
+                </p>
+                <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+                    <a href="https://www.linkedin.com/in/moksh-karia-1806093a6/" target = "_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/MokshKaria" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
+                    <a href="CV (1).pdf" download = "Moksh Karia CV">
+                        <button>Download CV</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard">
+        <div class="container" data-aos="fade-up">
+            <h1 class="section-title">My <span>Hub</span></h1>
+            <div class="dashboard-grid">
+                <div class="hub-card" onclick="window.location.href='#skills'">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Skills</h3>
+                    <p>Technical stack and expertise.</p>
+                </div>
+                <div class="hub-card" onclick="window.location.href='#certifications'">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h3>Certificates</h3>
+                    <p>My verified courses and training.</p>
+                </div>
+                <div class="hub-card" onclick="window.location.href='#about'">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <h3>Experience</h3>
+                    <p>Professional work history.</p>
+                </div>
+                <div class="hub-card" onclick="window.location.href='#about'">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <p>Academic background.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container" data-aos="fade-up" data-aos-duration="1200">
+            <h1 class="section-title">Technical <span>Skills</span></h1>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-code"></i> Frontend</h3>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React.js</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-server"></i> Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Python</li>
+                        <li>Database Management</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <div class="container" data-aos="fade-up" data-aos-duration="1200">
+            <h1 class="section-title">Certifications & <span>Courses</span></h1>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-img-box">
+                        <img src="certificates/java.jpg" alt="Java Certificate">
+                        <div class="cert-overlay">
+                            <a href="certificates/java.jpg" target="_blank">View Cert</a>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Java Training</h3>
+                        <p>Issued by <span>Spoken Tutorial, IIT Bombay</span></p>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-img-box">
+                        <img src="certificates/python.jpg" alt="Python Certificate">
+                        <div class="cert-overlay">
+                            <a href="certificates/python.jpg" target="_blank">View Cert</a>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Python 3.4.3 Training</h3>
+                        <p>Issued by <span>Spoken Tutorial, IIT Bombay</span></p>
+                    </div>
+                </div>
+    
+                <div class="cert-card">
+                    <div class="cert-img-box">
+                        <img src="certificates/php.jpg" alt="PHP MySQL Certificate">
+                        <div class="cert-overlay">
+                            <a href="certificates/php.jpg" target="_blank">View Cert</a>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>PHP and MySQL Training</h3>
+                        <p>Issued by <span>EduPyramids, IIT Bombay</span></p>
+                    </div>
+                </div>
+    
+                <div class="cert-card">
+                    <div class="cert-img-box">
+                        <img src="certificates/ios-ui.jpg" alt="iOS UI Certificate">
+                        <div class="cert-overlay">
+                            <a href="certificates/ios-ui.jpg" target="_blank">View Cert</a>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>GUI Design for iOS Apps</h3>
+                        <p>Issued by <span>Infosys Springboard</span></p>
+                    </div>
+                </div>
+    
+                <div class="cert-card">
+                    <div class="cert-img-box">
+                        <img src="certificates/django.jpg" alt="Django Certificate">
+                        <div class="cert-overlay">
+                            <a href="certificates/django.jpg" target="_blank">View Cert</a>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Django Verse Event</h3>
+                        <p>Issued by <span>CSI-SAKEC</span></p>
+                    </div>
+                </div>
+    
+                <div class="cert-card">
+                    <div class="cert-img-box">
+                        <img src="certificates/autocad.jpg" alt="AutoCAD Certificate">
+                        <div class="cert-overlay">
+                            <a href="certificates/autocad.jpg" target="_blank">View Cert</a>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Patent Drawing (AutoCAD)</h3>
+                        <p>Issued by <span>SAKEC IPRC</span></p>
+                    </div>
+                </div>
+    
+                <div class="cert-card">
+                    <div class="cert-img-box">
+                        <img src="certificates/c-training.jpg" alt="C Certificate">
+                        <div class="cert-overlay">
+                            <a href="certificates/c-training.jpg" target="_blank">View Cert</a>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>C Training</h3>
+                        <p>Issued by <span>Spoken Tutorial, IIT Bombay</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-container" data-aos="fade-up" data-aos-duration="1500">
+            <h1 class="section-title">About <span>Me</span></h1>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Contact Information</h3>
+                    <p><strong>Name:</strong> Moksh Nilesh Karia</p>
+                    <p><strong>Email:</strong> moksh.18241@sakec.ac.in</p>
+                    <p><strong>Location:</strong> Thane</p>
+                    <div class="about-socials">
+                        <a href="https://github.com/MokshKaria" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/moksh-karia-1806093a6/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    </div>
+                </div>
+                <div class="objective-card">
+                    <h3>Career Objective</h3>
+                    <p>To leverage my skills to create innovative software solutions while growing as a professional in the tech industry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+    AOS.init({offset:0});
+
+    function hamburg(){
+        const navbar = document.querySelector(".dropdown")
+        navbar.style.transform = "translateY(0)"
+    }
+
+    function cancel(){
+        const navbar = document.querySelector(".dropdown")
+        navbar.style.transform = "translateY(-100%)"
+    }
+    </script>
+</body>
+</html>
